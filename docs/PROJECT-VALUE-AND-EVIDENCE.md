@@ -1,0 +1,4 @@
+# Project value and evidence — owner review
+Problem: repeated preparation and reconciliation of procurement and tender materials. Approach: structured, traceable workflows with human review; reuse the existing project requirements and evidence.
+Evidence: the repository describes an isolated synthetic pilot. Technical tests do not certify real-world acceptance. Owner should distinguish a verified capability from a pilot and an untested hypothesis.
+Next step: prepare a short four-part overview (problem, approach, evidence, next step) using synthetic examples or already-public documentation only. Keep operational evidence in the authorized private workspace. No raw documents, customer information, financial figures, credentials or deployment changes. Do not claim acceptance without owner confirmation.
